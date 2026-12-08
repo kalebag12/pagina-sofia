@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101010;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #080808;
+}
+
+header h1, footer h2 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+header span, footer span {
+    color: #d8b47a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d8b47a;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 10%;
+    background: linear-gradient(90deg, #111, #292521);
+    gap: 35px;
+}
+
+.hero-text {
+    max-width: 480px;
+}
+
+.subtitulo {
+    color: #d8b47a;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 85px;
+    font-weight: 900;
+}
+
+.hero h2 span {
+    color: #d8b47a;
+}
+
+.hero-text p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero img {
+    width: 45%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.boton {
+    display: inline-block;
+    background: #d8b47a;
+    color: #111;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.musica {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.musica h2, .informacion h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.musica h2 span {
+    color: #d8b47a;
+}
+
+.canciones {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.cancion {
+    text-align: left;
+}
+
+.cancion img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cancion h3 {
+    margin-top: 12px;
+}
+
+.cancion p {
+    color: #aaa;
+    margin-top: 5px;
+}
+
+.biografia {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 10%;
+    background: #1b1b1b;
+}
+
+.biografia img {
+    width: 45%;
+    border-radius: 8px;
+}
+
+.biografia h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.biografia p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.informacion {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.informacion p {
+    margin: 12px;
+    color: #ccc;
+}
+
+footer {
+    background: #080808;
+    padding: 25px;
+    text-align: center;
+}
+
+footer p {
+    color: #aaa;
+    margin-top: 10px;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero, .biografia {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 55px;
+    }
+
+    .hero img, .biografia img {
+        width: 100%;
+    }
+
+    .canciones {
+        grid-template-columns: 1fr;
+    }
+}
+.cancion {
+    display: block;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.cancion:hover {
+    transform: translateY(-8px);
+}
+
+.cancion p {
+    color: #d8b47a;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.reproductor {
+    background: #1b1b1b;
+    text-align: center;
+    padding: 35px 15px;
+    margin: 20px auto;
+}
+
+.reproductor p {
+    color: #d8b47a;
+    margin: 10px;
+}
+
+.reproductor h3 {
+    margin: 15px;
+    letter-spacing: 2px;
+}
+
+.reproductor iframe {
+    max-width: 100%;
+    border: none;
+    border-radius: 10px;
+}
+.redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    background: #080808;
+}
+
+.redes a img {
+    width: 30px;
+    height: 30px;
+    transition: 0.3s;
+}
+
+.redes a:hover img {
+    transform: scale(1.25);
+}
+.mini-player {
+    background: #202020;
+    max-width: 450px;
+    margin: 35px auto;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #0005;
+}
+
+.player-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.music-note {
+    font-size: 35px;
+    color: #d8b47a;
+}
+
+.player-info h3 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.player-info p {
+    color: #aaa;
+    font-size: 13px;
+}
+/* ===== DISCOGRAFIA ===== */
+
+.discografia {
+    padding: 65px 8%;
+    text-align: center;
+    background: #101010;
+}
+
+.discografia h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.discografia h2 span {
+    color: #d8b47a;
+}
+
+.descripcion {
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.albumes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.album {
+    text-align: left;
+    transition: 0.3s;
+}
+
+.album:hover {
+    transform: translateY(-7px);
+}
+
+.album img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.album h3 {
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+.album p {
+    color: #d8b47a;
+    margin-top: 6px;
+}
+
+/* ===== ALBUM DESTACADO ===== */
+
+.destacado {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 65px 10%;
+    background: #1b1b1b;
+}
+
+.destacado img {
+    width: 40%;
+    max-width: 350px;
+    border-radius: 10px;
+}
+
+.destacado-texto {
+    flex: 1;
+}
+
+.destacado-texto h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.destacado-texto h2 span {
+    color: #d8b47a;
+}
+
+.destacado-texto p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* ===== CELULARES ===== */
+
+@media (max-width: 700px) {
+
+    .albumes {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .destacado {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .destacado img {
+        width: 100%;
+    }
+
+    .destacado-texto h2 {
+        font-size: 27px;
+    }
+
+}
+.texto-nosotros {
+    max-width: 650px;
+    margin: 20px auto 35px;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #c9c9c9;
+    font-weight: 400;
+    padding: 0 15px;
+}
